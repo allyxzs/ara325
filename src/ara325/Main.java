@@ -1,3 +1,4 @@
+// Java é a linguagem principal do projeto.
 package ara325;
 
 import com.sun.net.httpserver.HttpServer;
